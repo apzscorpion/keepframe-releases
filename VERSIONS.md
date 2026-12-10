@@ -17,3 +17,4 @@ Only the newest 3 releases keep their APK. Every version stays listed here.
 | v0.5.4 | 11 | 2026-12-09 | [2a4174a](https://github.com/apzscorpion/KeepFrame/commit/2a4174a7ebfc70b84bf2fe91b1660ba54ce24c0e) |
 | v0.5.5 | 12 | 2026-12-10 | [190f321](https://github.com/apzscorpion/KeepFrame/commit/190f321c6c30d652c3476c7c0e7437d67772ff06) |
 | v0.5.6 | 13 | 2026-12-10 | [e694e6f](https://github.com/apzscorpion/KeepFrame/commit/e694e6ff7dcb7fe8ccddae607aa8bd2f1c20381c) |
+| v0.5.7 | 14 | 2026-12-10 | [0e6834c](https://github.com/apzscorpion/KeepFrame/commit/0e6834ca27e6dbf8ca1f7ae10597fd519dafde70) |
