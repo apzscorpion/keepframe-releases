@@ -1,0 +1,2 @@
+# KeepFrame subscriptions: <ID> <paid until, inclusive>  (edited by scripts/approve.py)
+TTJJPQCX 2099-12-31
